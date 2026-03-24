@@ -1,0 +1,172 @@
+Build a modern, responsive web app called “Try Your Future”.
+
+APP PURPOSE:
+This is an AI-powered life simulation app that shows users their future based on their daily habits, decisions, and lifestyle choices. It should feel emotional, motivational, and realistic.
+
+TARGET USERS:
+Students and young people who want to improve their life, productivity, confidence, fitness, and success.
+
+------------------------------------
+
+CORE FEATURES:
+
+1. ONBOARDING:
+- Ask user for:
+  - Name
+  - Goals (study, fitness, money, self-improvement)
+  - Current daily habits (study hours, screen time, sleep, etc.)
+- Store this data
+
+------------------------------------
+
+2. PATH SELECTION:
+- Let user choose lifestyle:
+  - Discipline Mode
+  - Gym Mode
+  - Hustle Mode
+  - Lazy Mode
+- Allow combination of multiple paths
+
+------------------------------------
+
+3. FUTURE SIMULATION (MAIN FEATURE):
+
+A. Future Story Mode:
+- Generate a story showing user’s life after:
+  - 30 days
+  - 90 days
+  - 1 year
+- Story should feel real (morning to night routine, emotions, results)
+
+B. Future Avatar:
+- Show a visual or descriptive version of the user:
+  - Fit / confident / stressed / tired
+
+C. Two-Life Comparison:
+- Show side-by-side:
+  - Good habits vs bad habits
+  - Compare results (marks, confidence, money, lifestyle)
+
+D. Time Skip Buttons:
+- Buttons for:
+  - +30 days
+  - +90 days
+  - +1 year
+
+------------------------------------
+
+4. REALITY ENGINE:
+
+- Analyze user habits and detect patterns
+- Show “Reality vs Illusion” messages
+  Example:
+  “You say you will study tomorrow, but your pattern shows delay.”
+
+- Regret Simulator:
+  Show missed opportunities and consequences (keep balanced, not too harsh)
+
+- Future Score System:
+  - Discipline Score (0–10)
+  - Consistency Score
+  - Success Probability %
+
+------------------------------------
+
+5. ACTION SYSTEM:
+
+A. Daily Missions:
+- Generate small tasks:
+  Example:
+  “Study 30 minutes → improves future by +2%”
+
+B. Daily Alignment Check:
+- Ask:
+  “Did you follow your path today?”
+- YES → increase streak
+- NO → show warning and reduce progress
+
+C. Streak System:
+- Track daily streaks
+- Show progress improving future
+
+------------------------------------
+
+6. AI INTERACTION:
+
+- Add AI-generated responses for:
+  - Future stories
+  - Advice
+  - Motivation
+
+- “Future You Talks”:
+  - Show messages from future self
+  Example:
+  “Thank you for working hard, my life is better because of you.”
+
+------------------------------------
+
+7. EXPERIMENT MODE:
+
+- Let user test:
+  Example:
+  “What if I study 2 hours daily?”
+- Simulate and show future outcome
+
+------------------------------------
+
+8. LIFE AREAS DASHBOARD:
+
+Separate tracking for:
+- Studies
+- Fitness
+- Money
+- Mindset
+
+------------------------------------
+
+9. SOCIAL + VIRAL FEATURES:
+
+- Shareable “Future Card”
+  Example:
+  “My life in 90 days 😳”
+
+- Optional leaderboard (compare progress with others)
+
+------------------------------------
+
+UI / DESIGN REQUIREMENTS:
+
+- Clean, modern UI (dark + light mode)
+- Mobile-friendly (responsive)
+- Smooth animations
+- Card-based layout
+- Dashboard with progress bars and stats
+
+------------------------------------
+
+TECH REQUIREMENTS:
+
+- Use simple frontend (HTML, CSS, JavaScript or React)
+- Store user data locally or simple database
+- Use AI API or mock function to generate future stories
+
+------------------------------------
+
+GOAL:
+
+The app should feel like:
+- A life simulator
+- A motivational coach
+- A habit tracker
+
+It should be simple, engaging, and emotionally impactful.
+
+------------------------------------
+
+Start by building a working MVP with:
+- Habit input
+- Future story output
+- Daily mission
+- Streak tracking
+
+Then expand features step by step.
